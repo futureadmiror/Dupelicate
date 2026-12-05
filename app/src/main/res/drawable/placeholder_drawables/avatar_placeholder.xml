@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PROFILE PHOTO PLACEHOLDER: shown on the profile screen.
+     Replace by deleting this file and adding your own avatar_placeholder.png (same name). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path android:fillColor="#FFD5D9E6" android:pathData="M50,50m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0" />
+    <path android:fillColor="#FFA0A4B5" android:pathData="M50,38m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <path android:fillColor="#FFA0A4B5" android:pathData="M22,86Q22,58 50,58Q78,58 78,86Q66,100 50,100Q34,100 22,86Z" />
+</vector>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTFIT PHOTO PLACEHOLDER: shown while a look photo loads or is missing.
+     Replace by deleting this file and adding your own outfit_placeholder.png (same name). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="160dp"
+    android:viewportWidth="120"
+    android:viewportHeight="160">
+    <path android:fillColor="#FFD6D2EA" android:pathData="M0,0h120v160h-120z" />
+    <path android:fillColor="#FFA9A4C8" android:pathData="M60,32m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" />
+    <path android:fillColor="#FFA9A4C8" android:pathData="M28,140Q28,70 60,70Q92,70 92,140Z" />
+</vector>

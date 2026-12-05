@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ITEM PHOTO PLACEHOLDER: shown for tagged items that have no photo.
+     Replace by deleting this file and adding your own item_placeholder.png (same name). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+    <path android:fillColor="#FFD6D2EA" android:pathData="M0,0h80v80h-80z" />
+    <path android:fillColor="#FFA9A4C8" android:pathData="M26,22L34,16Q40,22 46,16L54,22L62,32L54,38L54,64L26,64L26,38L18,32Z" />
+</vector>

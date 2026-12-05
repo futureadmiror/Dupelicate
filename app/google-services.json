@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "509938265531",
+    "project_id": "dupelicate",
+    "storage_bucket": "dupelicate.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509938265531:android:99cc2804f73fb22187e89e",
+        "android_client_info": {
+          "package_name": "com.company.dupelicate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYLgDPtjiA2xWXWm64UzSS7whD19SHk9c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509938265531:android:4c392497781ffd1d87e89e",
+        "android_client_info": {
+          "package_name": "com.example.dupelicate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYLgDPtjiA2xWXWm64UzSS7whD19SHk9c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
